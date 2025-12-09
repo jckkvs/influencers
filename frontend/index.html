@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kotonoha - Influence Engine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+        <!-- Header / Hero -->
+        <header class="glass-panel">
+            <h1>Kotonoha <span class="subtitle">Influence Engine</span></h1>
+            <div class="command-bar">
+                <input type="text" id="commandInput"
+                    placeholder="Issue a decree (e.g., 'Attack the enemy with fury')..." autocomplete="off">
+                <button id="sendCommandBtn">Issue Command</button>
+            </div>
+        </header>
+
+        <!-- Main Content Grid -->
+        <main class="main-grid">
+
+            <!-- Left: Hierarchy Visualization -->
+            <section class="hierarchy-section glass-panel">
+                <h2>Clan Hierarchy</h2>
+                <div id="hierarchyWrapper" style="flex: 1; position: relative; overflow: hidden;">
+                    <canvas id="hierarchyCanvas"></canvas>
+                </div>
+            </section>
+
+            <!-- Right: Inspector / Logs -->
+            <aside class="sidebar-section">
+
+                <!-- Character Inspector -->
+                <div class="inspector glass-panel" id="inspectorPanel">
+                    <h2>Character Analysis</h2>
+                    <div id="radarContainer"
+                        style="width: 100%; height: 300px; display: flex; justify-content: center;">
+                        <!-- SVG Chart -->
+                    </div>
+                </div>
+
+                <!-- Event Logs -->
+                <div class="logs glass-panel">
+                    <h2>Command Log</h2>
+                    <ul id="logList" class="log-list">
+                        <!-- Logs go here -->
+                    </ul>
+                </div>
+
+            </aside>
+
+        </main>
+    </div>
+
+    <script src="graph.js"></script>
+    <script src="charts.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
